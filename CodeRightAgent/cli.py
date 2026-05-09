@@ -26,10 +26,10 @@ DEFAULT_SECRET_ENV_NAMES = (
 )
 
 WELCOME_ART = (
-    "        /\\___/\\\\",
-    "       (  o o  )",
-    "       /   ^   \\\\",
-    "      /|       |\\\\",
+    "  CCC   ooo   ddd   eee   RRR   iii   ggg  h h  ttt ",
+    " C     o   o d  d  e     R  R   i   g  g  hhh   t  ",
+    " C     o   o d  d  eee   RRR    i   gggg  h h   t  ",
+    "  CCC   ooo   ddd   eee  R  RR iii   ggg  h h   tt ",
 )
 WELCOME_NAME = "CodeRightAgent"
 WELCOME_SUBTITLE = "local coding agent"
